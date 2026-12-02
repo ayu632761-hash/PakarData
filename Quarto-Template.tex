@@ -1935,31 +1935,84 @@ Mahasiswa disarankan melengkapi pemahaman dengan merujuk pada:
 
 \chapter{Hypothesis Testing}\label{hypothesis-testing}
 
-\bookmarksetup{startatroot}
-
-\chapter{Pendahuluan}\label{pendahuluan}
-
-\textbf{Program Studi:} Data Science \textbf{Konteks Sesi:} Pertemuan 10
--- Konsep dan Uji Hipotesis Dalam sidang pengadilan berlaku asas
-\textbf{praduga tak bersalah}: terdakwa dianggap tidak bersalah sampai
-jaksa menghadirkan bukti yang \textbf{cukup kuat} untuk meyakinkan hakim
-sebaliknya. Jika bukti kurang kuat, putusannya adalah ``tidak terbukti
-bersalah'' -- bukan ``terbukti tidak bersalah''. Hakim juga bisa keliru:
-menghukum orang yang tidak bersalah, atau membebaskan orang yang
-bersalah. Uji hipotesis bekerja dengan logika yang \textbf{persis sama}.
-Kita memulai dengan asumsi ``tidak ada efek/perbedaan'' (H0), lalu
-bertanya: \textbf{jika asumsi itu benar, seberapa mengejutkan data yang
-kita peroleh?} Jika sangat mengejutkan, kita menolak asumsi tersebut.
-Pertemuan ini membangun kerangka konsepnya; Pertemuan 11--14
-menerapkannya pada berbagai uji.
+Dalam sidang pengadilan berlaku asas praduga tak bersalah: terdakwa
+dianggap tidak bersalah sampai jaksa menghadirkan bukti yang cukup kuat
+untuk meyakinkan hakim sebaliknya. Jika bukti kurang kuat, putusannya
+adalah ``tidak terbukti bersalah'' -- bukan ``terbukti tidak bersalah''.
+Hakim juga bisa keliru: menghukum orang yang tidak bersalah, atau
+membebaskan orang yang bersalah.
 
 Uji hipotesis bekerja dengan logika yang persis sama. Kita memulai
 dengan asumsi ``tidak ada efek/perbedaan'' (\(H_0\)), lalu bertanya:
 \emph{jika asumsi itu benar, seberapa mengejutkan data yang kita
 peroleh?} Jika sangat mengejutkan, kita menolak asumsi tersebut.
 Pertemuan ini membangun kerangka konsepnya; Pertemuan 11--14
-menerapkannya pada berbagai uji. Uji hipotesis artinya \textbf{menguji
-dugaan} atau menguji informasi dari sampel apakah bisa mewakili populasi
+menerapkannya pada berbagai uji.
+
+\section{Tujuan Pembelajaran}\label{tujuan-pembelajaran}
+
+Setelah menyelesaikan praktikum ini, mahasiswa mampu:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Merumuskan hipotesis nol (\(H_0\)) dan hipotesis alternatif (\(H_1\)),
+  baik dua arah maupun satu arah.
+\item
+  Menjelaskan tingkat signifikansi (\(\alpha\)), statistik uji, nilai
+  kritis, dan daerah penolakan.
+\item
+  Menghitung dan menafsirkan \emph{p-value} dengan benar.
+\item
+  Mengambil keputusan (tolak \(H_0\) atau gagal menolak \(H_0\)) dan
+  menuliskan kesimpulan dalam konteks.
+\item
+  Menjelaskan kesalahan Tipe I dan Tipe II, \emph{power}, serta faktor
+  yang memengaruhinya melalui simulasi.
+\item
+  Membedakan signifikansi statistik dan signifikansi praktis, serta
+  mengenali penyalahgunaan \emph{p-value}.
+\end{enumerate}
+
+\section{Peta Alur Belajar}\label{peta-alur-belajar}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Tahap
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bagian
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Fokus
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Logika Uji Hipotesis & Analogi pengadilan; ``seberapa
+mengejutkan?'' \\
+2 & Merumuskan Hipotesis & \(H_0\), \(H_1\); dua arah dan satu arah \\
+3 & Komponen Uji & \(\alpha\), statistik uji, nilai kritis,
+\emph{p-value} \\
+4 & Prosedur Lima Langkah & Contoh lengkap dua arah dan satu arah \\
+5 & Hubungan dengan CI & Uji dua arah vs selang kepercayaan \\
+6 & Kesalahan Tipe I dan II & Simulasi \(\alpha\), \(\beta\), dan
+\emph{power} \\
+7 & Menafsirkan dengan Bijak & Signifikansi praktis; miskonsepsi;
+\emph{p-hacking} \\
+8--9 & Studi Kasus \& Latihan Mandiri & Pemantauan kepatuhan baku
+mutu \\
+10--12 & Referensi Praktis & Kesalahan umum, cheat sheet R, glosarium \\
+\end{longtable}
+}
+
+Praktikum ini hanya menggunakan \textbf{base R} (tidak memerlukan
+instalasi paket tambahan).
 
 \bookmarksetup{startatroot}
 
