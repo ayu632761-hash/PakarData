@@ -13,3 +13,4 @@ _book/
 /.quarto/
 /PakarData_backup/
 **/*.quarto_ipynb
+/PakarData/
