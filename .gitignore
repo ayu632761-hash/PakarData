@@ -11,5 +11,5 @@ _book/
 .Renviron
 
 /.quarto/
-
+/PakarData_backup/
 **/*.quarto_ipynb
