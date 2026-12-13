@@ -60,6 +60,10 @@ hasil <- replicate(3000, {
 round(rowMeans(hasil), 3)   # proporsi "menemukan perbedaan" padahal tidak ada
 ```
 
+```{r}
+library(knitr)
+```
+
 Pendekatan 15 uji t "menemukan" perbedaan palsu jauh lebih sering dari 5%, sedangkan ANOVA menjaga kesalahan Tipe I di sekitar 5%.
 
 # Uji F: Membandingkan Dua Varians
@@ -112,7 +116,7 @@ var.test(mesin_A, mesin_B)
 
 **Kesimpulan:** varians mesin A sekitar 2.8 kali varians mesin B ($p = 0.048$). Pada taraf 5%, konsistensi kedua mesin berbeda secara signifikan; mesin B lebih konsisten.
 
- **Peringatan:** uji F untuk dua varians **sangat peka** terhadap penyimpangan normalitas. Untuk memilih antara uji t *pooled* dan Welch, jangan mengandalkan uji F – cukup gunakan Welch (Pertemuan 11). Peran terpenting distribusi F justru ada di ANOVA.
+**Peringatan:** uji F untuk dua varians **sangat peka** terhadap penyimpangan normalitas. Untuk memilih antara uji t *pooled* dan Welch, jangan mengandalkan uji F – cukup gunakan Welch (Pertemuan 11). Peran terpenting distribusi F justru ada di ANOVA.
 
 # Logika One-Way ANOVA
 
